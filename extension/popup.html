@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Steam Ücretsiz Oyun Toplayıcı</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <h1>Steam Ücretsiz Oyun Toplayıcı</h1>
+      </div>
+      <span id="session-badge" class="session-badge">Kontrol Ediliyor</span>
+    </header>
+
+    <section class="control-card">
+      <div class="auto-row">
+        <div>
+          <div class="auto-title">Tam Otomatik Ekleme Modu</div>
+          <div class="auto-desc">Yeni oyun bulunduğunda sormadan kütüphaneye ekler</div>
+        </div>
+        <button id="auto-toggle-btn" type="button" class="toggle-btn" aria-pressed="false">Kapalı</button>
+      </div>
+      <button id="scan-btn" type="button" class="primary-btn">Ücretsiz Oyunları Tara</button>
+    </section>
+
+    <div id="status-banner" class="status-banner hidden"></div>
+
+    <section class="section">
+      <div class="section-header">
+        <h2>Kütüphanede Olmayan Oyunlar</h2>
+        <span id="games-count" class="count-text">0 oyun</span>
+      </div>
+      <div id="games-list" class="games-list"></div>
+      <button id="claim-btn" type="button" class="claim-btn hidden">Seçilenleri Kütüphaneye Ekle</button>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <h2>Son Eklenen Oyunlar Geçmişi</h2>
+        <button id="clear-history-btn" type="button" class="text-btn">Temizle</button>
+      </div>
+      <div id="history-list" class="history-list"></div>
+    </section>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

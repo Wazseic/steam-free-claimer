@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Steam Ücretsiz Oyun Toplayıcı",
+  "version": "1.0.0",
+  "description": "Aktif %100 indirimli Steam oyunlarını tarar ve tarayıcınızdaki aktif Steam oturumuyla kütüphanenize ekler.",
+  "permissions": [
+    "storage",
+    "cookies",
+    "alarms"
+  ],
+  "host_permissions": [
+    "https://store.steampowered.com/*",
+    "https://www.gamerpower.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Steam Ücretsiz Oyun Toplayıcı"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://store.steampowered.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
